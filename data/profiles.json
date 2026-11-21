@@ -80,6 +80,41 @@
                         "images/games/final-fantasy-vii-remake/print-02.jpg",
                         "images/games/final-fantasy-vii-remake/print-03.jpg"
                     ]
+                },
+                {
+                    "nome": "Marvel's Spider-Man Remastered",
+                    "plataforma": "Playstation 5",
+                    "imagem": "images/games/marvels-spider-man-remastered/cover.jpg",
+                    "data_finalizacao": "2026-11-21",
+                    "avaliacao": 9.8,
+                    "prints": [
+                        "images/games/marvels-spider-man-remastered/print-01.jpg",
+                        "images/games/marvels-spider-man-remastered/print-02.jpg",
+                        "images/games/marvels-spider-man-remastered/print-03.jpg",
+                        "images/games/marvels-spider-man-remastered/print-04.jpg",
+                        "images/games/marvels-spider-man-remastered/print-05.jpg",
+                        "images/games/marvels-spider-man-remastered/print-06.jpg",
+                        "images/games/marvels-spider-man-remastered/print-07.jpg",
+                        "images/games/marvels-spider-man-remastered/print-08.jpg",
+                        "images/games/marvels-spider-man-remastered/print-09.jpg",
+                        "images/games/marvels-spider-man-remastered/print-10.jpg",
+                        "images/games/marvels-spider-man-remastered/print-11.jpg"
+                    ]
+                },
+                {
+                    "nome": "Astro's Playroom",
+                    "plataforma": "Playstation 5",
+                    "imagem": "images/games/astros-playroom/cover.jpg",
+                    "data_finalizacao": "2026-11-14",
+                    "avaliacao": 10,
+                    "prints": [
+                        "images/games/astros-playroom/print-01.jpg",
+                        "images/games/astros-playroom/print-02.jpg",
+                        "images/games/astros-playroom/print-03.jpg",
+                        "images/games/astros-playroom/print-04.jpg",
+                        "images/games/astros-playroom/print-05.jpg",
+                        "images/games/astros-playroom/print-06.jpg"
+                    ]
                 }
             ]
         },
@@ -115,8 +150,7 @@
                     "imagem": "images/games/megaton-musashi-w/cover.jpg",
                     "data_finalizacao": "2025-06-01",
                     "avaliacao": 10,
-                    "prints": [
-                    ]
+                    "prints": []
                 }
             ]
         },
