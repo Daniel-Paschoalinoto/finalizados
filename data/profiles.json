@@ -296,6 +296,36 @@
                         "images/games/the-last-of-us/print-05.jpeg",
                         "images/games/the-last-of-us/print-06.jpeg"
                     ]
+                },
+                {
+                    "nome": "The Last of Us - Part II",
+                    "plataforma": "Playstation 5",
+                    "imagem": "images/games/the-last-of-us-ii/cover.jpeg",
+                    "data_finalizacao": "2026-12-10",
+                    "avaliacao": 7.8,
+                    "prints": [
+                        "images/games/the-last-of-us-ii/print-01.jpg",
+                        "images/games/the-last-of-us-ii/print-02.jpg",
+                        "images/games/the-last-of-us-ii/print-03.jpg",
+                        "images/games/the-last-of-us-ii/print-04.jpg",
+                        "images/games/the-last-of-us-ii/print-05.jpg",
+                        "images/games/the-last-of-us-ii/print-06.jpg",
+                        "images/games/the-last-of-us-ii/print-07.jpg",
+                        "images/games/the-last-of-us-ii/print-08.jpg",
+                        "images/games/the-last-of-us-ii/print-00.jpg",
+                        "images/games/the-last-of-us-ii/print-10.jpg",
+                        "images/games/the-last-of-us-ii/print-11.jpg"
+                    ]
+                },
+                {
+                    "nome": "Far Cry 3",
+                    "plataforma": "Playstation 3",
+                    "imagem": "images/games/far-cry-3/cover.jpg",
+                    "data_finalizacao": "2024-06-04",
+                    "avaliacao": 10,
+                    "prints": [
+                        "images/games/far-cry-3/print-01.jpg"
+                    ]
                 }
             ]
         }
