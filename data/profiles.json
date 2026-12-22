@@ -241,7 +241,18 @@
                     "imagem": "images/games/uncharted-drakes-fortune/cover.jpg",
                     "data_finalizacao": "2026-12-19",
                     "avaliacao": 10,
-                    "prints": []
+                    "prints": [
+                        "images/games/uncharted-drakes-fortune/print-01.jpg",
+                        "images/games/uncharted-drakes-fortune/print-02.jpg",
+                        "images/games/uncharted-drakes-fortune/print-03.jpg",
+                        "images/games/uncharted-drakes-fortune/print-04.jpg",
+                        "images/games/uncharted-drakes-fortune/print-05.jpg",
+                        "images/games/uncharted-drakes-fortune/print-06.jpg",
+                        "images/games/uncharted-drakes-fortune/print-07.jpg",
+                        "images/games/uncharted-drakes-fortune/print-08.jpg",
+                        "images/games/uncharted-drakes-fortune/print-09.jpg",
+                        "images/games/uncharted-drakes-fortune/print-10.jpg"
+                    ]
                 }
             ]
         },
