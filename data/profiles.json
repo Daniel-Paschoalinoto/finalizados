@@ -234,6 +234,14 @@
                         "images/games/god-of-war-ragnarok/print-38.jpg",
                         "images/games/god-of-war-ragnarok/print-39.jpg"
                     ]
+                },
+                {
+                    "nome": "Uncharted: Drake's Fortune",
+                    "plataforma": "Playstation 5",
+                    "imagem": "images/games/uncharted-drakes-fortune/cover.jpg",
+                    "data_finalizacao": "2026-12-19",
+                    "avaliacao": 10,
+                    "prints": []
                 }
             ]
         },
