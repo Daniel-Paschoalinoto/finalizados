@@ -283,9 +283,9 @@ function openGame(game) {
         closeGame();
     });
 
-    document.querySelectorAll(".print-card").forEach(print => {
+    document.querySelectorAll(".print-card").forEach((print, index) => {
         print.addEventListener("click", () => {
-            openLightbox(print.dataset.print);
+            openLightbox(game.prints, index);
         });
     });
 
@@ -295,9 +295,11 @@ function openGame(game) {
     });
 }
 
-function openLightbox(imageSrc) {
-    const lightbox = document.createElement("div");
+function openLightbox(prints, startIndex = 0) {
+    let currentIndex = startIndex;
+    const hasMultiple = prints.length > 1;
 
+    const lightbox = document.createElement("div");
     lightbox.className = "image-lightbox";
 
     lightbox.innerHTML = `
@@ -305,26 +307,90 @@ function openLightbox(imageSrc) {
             ×
         </button>
 
+        ${hasMultiple ? `
+            <button class="lightbox-nav lightbox-prev" aria-label="Anterior">
+                ‹
+            </button>
+        ` : ""}
+
         <img
             class="lightbox-image"
-            src="${imageSrc}"
+            src="${prints[currentIndex]}"
             alt="Print ampliado"
         >
+
+        ${hasMultiple ? `
+            <button class="lightbox-nav lightbox-next" aria-label="Próximo">
+                ›
+            </button>
+        ` : ""}
     `;
 
     document.body.appendChild(lightbox);
+
+    const img = lightbox.querySelector(".lightbox-image");
+
+    const navigate = delta => {
+        if (!hasMultiple) return;
+        currentIndex = (currentIndex + delta + prints.length) % prints.length;
+        img.src = prints[currentIndex];
+    };
 
     requestAnimationFrame(() => {
         lightbox.classList.add("active");
     });
 
+    const keyHandler = event => {
+        if (event.key === "Escape") {
+            close();
+        } else if (event.key === "ArrowLeft") {
+            navigate(-1);
+        } else if (event.key === "ArrowRight") {
+            navigate(1);
+        }
+    };
+
     const close = () => {
+        document.removeEventListener("keydown", keyHandler);
         lightbox.classList.remove("active");
 
         setTimeout(() => {
             lightbox.remove();
         }, 300);
     };
+
+    if (hasMultiple) {
+        lightbox.querySelector(".lightbox-prev").addEventListener("click", event => {
+            event.stopPropagation();
+            navigate(-1);
+        });
+
+        lightbox.querySelector(".lightbox-next").addEventListener("click", event => {
+            event.stopPropagation();
+            navigate(1);
+        });
+    }
+
+    let touchStartX = 0;
+    let touchStartY = 0;
+
+    lightbox.addEventListener("touchstart", event => {
+        if (event.touches.length === 1) {
+            touchStartX = event.touches[0].clientX;
+            touchStartY = event.touches[0].clientY;
+        }
+    }, { passive: true });
+
+    lightbox.addEventListener("touchend", event => {
+        if (event.changedTouches.length === 1) {
+            const dx = event.changedTouches[0].clientX - touchStartX;
+            const dy = event.changedTouches[0].clientY - touchStartY;
+
+            if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+                navigate(dx < 0 ? 1 : -1);
+            }
+        }
+    }, { passive: true });
 
     lightbox.addEventListener("click", event => {
         if (
@@ -335,12 +401,7 @@ function openLightbox(imageSrc) {
         }
     });
 
-    document.addEventListener("keydown", function escapeHandler(event) {
-        if (event.key === "Escape") {
-            close();
-            document.removeEventListener("keydown", escapeHandler);
-        }
-    });
+    document.addEventListener("keydown", keyHandler);
 }
 
 function closeGame(scroll = true) {
